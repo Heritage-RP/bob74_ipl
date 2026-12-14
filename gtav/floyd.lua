@@ -55,7 +55,8 @@ Floyd = {
     },
 
     LoadDefault = function()
-        Floyd.Style.Set(Floyd.Style.normal)
+        -- Fork: the convar bob74_ipl_floyd picks the look (hrp/floyd.lua)
+        Floyd.Style.Set(HrpFloyd.Style(GetConvar, Floyd))
         Floyd.MrJam.Set(Floyd.MrJam.normal)
 
         RefreshInterior(Floyd.interiorId)

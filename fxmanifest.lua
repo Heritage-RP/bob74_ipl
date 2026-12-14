@@ -181,4 +181,6 @@ client_scripts {
     , "dlc_mansions/mansion_basement3.lua"
     -- Fork: convar bob74_ipl_mansions "original" puts the pre-DLC map back on the villa lots (PATCHES.md)
     , "hrp/mansions.lua"
+    -- Fork: convar bob74_ipl_floyd "bare" leaves Floyd's house without its clean furniture (PATCHES.md)
+    , "hrp/floyd.lua"
 }

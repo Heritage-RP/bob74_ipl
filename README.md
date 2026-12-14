@@ -8,8 +8,9 @@ This resource has been completely rewritten from scratch since v2.0. You can cus
 
 Fork used by the core of [Heritage-RP/PRODUCTION-SERVER](https://github.com/Heritage-RP). Its patches are listed in
 [PATCHES.md](PATCHES.md): the villa lots switch (replicated convar `bob74_ipl_mansions`: `villas` by default, as
-upstream, or `original` for the pre-DLC map on the three lots of "A Safehouse in the Hills"), logs through HrpLog, Lua
-tests (`tests/run.sh`).
+upstream, or `original` for the pre-DLC map on the three lots of "A Safehouse in the Hills"), the look of Floyd's house
+(replicated convar `bob74_ipl_floyd`: `normal` by default, or `bare` for a map that redecorates it), logs through
+HrpLog, Lua tests (`tests/run.sh`).
 
 ## Download
 - Latest version: https://github.com/Bob74/bob74_ipl/releases/latest
