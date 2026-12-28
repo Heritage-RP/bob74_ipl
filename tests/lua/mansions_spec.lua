@@ -47,9 +47,14 @@ end
 check('nothing kept on the side any more', M.keep == nil)
 
 -- 2. #367: the removed list holds no terrain of the pre-DLC map, the restored list holds the terrain of every lot.
---    Lists of building_controller.c (game script, legacy builds 3725 and 3889): 57 villa IPLs out, 12 original IPLs in.
+--    Lists of building_controller.c (game script, legacy builds 3725 and 3889): 57 villa IPLs out, 12 original IPLs in,
+--    plus the 7 *_original_lod maps of the fork.
 check('57 villa IPLs removed', #M.remove == 57)
-check('12 original IPLs restored', #M.restore == 12)
+check('12 original IPLs and 7 far maps restored', #M.restore == 19)
+for _, map in ipairs({ 'hei_ch1_06e_mansion', 'hei_ch1_06f_mansion', 'hei_ch1_06e_props', 'hei_ch1_roads',
+    'apa_ch2_04_mansion', 'apa_ch2_04_props', 'hei_ch1_09_mansion' }) do
+    check(map .. '_original restored with its far map', restoreSet[map .. '_original'] and restoreSet[map .. '_original_lod'])
+end
 for name in pairs(removeSet) do
     check(name .. ' is a villa IPL, not an original one', not name:find('original', 1, true))
 end

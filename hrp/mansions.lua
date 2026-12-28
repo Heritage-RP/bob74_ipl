@@ -8,7 +8,8 @@
 -- this file does what the game's own building_controller.c script does when it puts the old map back for the story
 -- missions (decompiled scripts, legacy builds 3725 and 3889, same IPL names): remove every villa IPL, request every
 -- "original" IPL, hide the villa minimap overlays. Checked at start then every 30 s, in case the game or another
--- resource switches the villas on again.
+-- resource switches the villas on again. On top of the game's list, it requests the *_original_lod maps (the ground of
+-- the lots seen from afar). stream/mansions/ goes with "original": see PATCHES.md.
 
 HrpMansions = {
     minBuild = 3717,
@@ -109,6 +110,14 @@ HrpMansions = {
         "hei_ch1_09_mansion_original_lodlights",
         "hei_ch1_09_props_original_distantlights",
         "hei_ch1_09_props_original_lodlights",
+        -- Not in the list of building_controller.c: the far view of the same maps.
+        "hei_ch1_06e_mansion_original_lod",
+        "hei_ch1_06f_mansion_original_lod",
+        "hei_ch1_06e_props_original_lod",
+        "hei_ch1_roads_original_lod",
+        "apa_ch2_04_mansion_original_lod",
+        "apa_ch2_04_props_original_lod",
+        "hei_ch1_09_mansion_original_lod",
     },
 
     --- Removes every active villa IPL and requests every inactive original IPL. Returns both lists of names.
